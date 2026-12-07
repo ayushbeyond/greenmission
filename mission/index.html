@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Green Mission India 360° · A family legacy of growing, healing and learning</title>
+<meta name="description" content="Green Mission India 360° grows from the Marwal family's Green House in Indore: home gardens, Ayurvedic wellness, school programmes and chemical-free food, rooted in Dadaji's legacy.">
+<meta property="og:title" content="Green Mission India 360°">
+<meta property="og:description" content="A family legacy of growing, healing and learning, from Green House, Indore.">
+<meta property="og:url" content="https://greenmission.in/mission/">
+<meta property="og:image" content="https://greenmission.in/img/og.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="../brand/logos/gmi-favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Fraunces:ital,wght@1,400;1,600&family=Mukta:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#0F3A2E;--forest:#0A2A20;--deep:#071E17;--canopy:#2E5D46;--sage:#A6B78A;--sprout:#D4E85A;--paper:#F4F1E7;--mist:#EAE6D8;--earth:#B6654A;--ink:#14231C;--muted:#5E6459;--neembu:#E4BE3F;--mirchi:#A8322A;--tamatar:#DB5B35;--line:rgba(15,58,46,.14);--line-d:rgba(244,241,231,.14)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Instrument Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+em.s{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:400}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+section{padding:clamp(64px,9vw,120px) 0}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,52px)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;color:var(--canopy);padding:6px 12px;border:1px solid var(--line);border-radius:99px}
+.dark .eyebrow,.on-photo .eyebrow{color:var(--sprout);border-color:var(--line-d)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:620px;margin-top:18px}
+.dark{background:var(--deep);color:var(--paper)}
+.dark .lead{color:rgba(244,241,231,.75)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 15px 'Instrument Sans',sans-serif;padding:14px 22px;border-radius:99px;text-decoration:none;transition:transform .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-lime{background:var(--sprout);color:var(--deep)}
+.btn-ghost{border:1px solid currentColor;opacity:.9}
+.btn-pine{background:var(--pine);color:var(--paper)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* nav */
+.nav{position:fixed;top:12px;left:0;right:0;z-index:20}
+.nav .bar{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pill{background:rgba(244,241,231,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:99px}
+.logo{display:flex;align-items:center;padding:8px 16px}
+.logo img{height:30px;width:auto}
+.links{display:flex;gap:2px;padding:5px}
+.links a{font-size:14px;font-weight:500;text-decoration:none;padding:8px 14px;border-radius:99px}
+.links a:hover{background:var(--mist)}
+@media(max-width:860px){.links{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:var(--paper);padding-bottom:clamp(48px,7vw,90px)}
+.hero .bg{position:absolute;inset:0;background:url(../img/hero.webp) center/cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,30,23,.25) 0%,rgba(7,30,23,.35) 45%,rgba(7,30,23,.92) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(42px,7.4vw,96px);line-height:.98;margin:18px 0 20px;max-width:13ch}
+.hero p{max-width:560px;font-size:clamp(17px,1.7vw,20px);color:rgba(244,241,231,.84)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.hero .ctas .btn-ghost{color:var(--paper)}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="bar">
+    <a class="logo pill" href="./" aria-label="Green Mission India 360° home"><img src="../brand/logos/gmi-horizontal-pine.svg" alt="Green Mission India 360°"></a>
+    <nav class="links pill" aria-label="Main">
+      <a href="#legacy">Legacy</a><a href="#pillars">360°</a><a href="#box">Medicinal Box</a><a href="#schools">Schools</a><a href="#food">Pure Food</a><a href="../">NMT Green Ride</a>
+    </nav>
+    <a class="btn btn-lime" href="#contact">Connect</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="bg" role="img" aria-label="Green fields at golden hour"></div>
+  <div class="wrap">
+    <span class="eyebrow rv">Green House · Mahesh Nagar, Indore</span>
+    <h1 class="rv">A family legacy, <em class="s">grown for India.</em></h1>
+    <p class="rv">Green Mission India 360° carries forward Dadaji's way of life: grow your own, heal with nature, keep the soil clean and teach the next generation to do the same.</p>
+    <div class="ctas rv"><a class="btn btn-lime" href="#pillars">Explore the mission</a><a class="btn btn-ghost" href="../">Join NMT Green Ride 2026</a></div>
+  </div>
+</section>
+
+<style>
+.legacy-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:start}
+.legacy-grid figure{border-radius:28px;overflow:hidden;aspect-ratio:4/3.4}
+.legacy-grid figure img{width:100%;height:100%;object-fit:cover}
+.roots{margin-top:30px;display:grid;gap:12px}
+.roots div{padding:16px 18px;background:#fff;border:1px solid var(--line);border-radius:18px}
+.roots b{display:block;font-size:16px}
+.roots span{font-size:14px;color:var(--muted)}
+.tree{margin-top:56px;padding:clamp(24px,4vw,44px);background:var(--pine);color:var(--paper);border-radius:32px}
+.tree h3{font-size:22px;margin-bottom:22px}
+.tiers{display:grid;gap:14px}
+.tier{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;align-items:center;padding-top:14px;border-top:1px solid var(--line-d)}
+.tier>span{font-size:13px;font-weight:600;color:var(--sprout)}
+.people{display:flex;flex-wrap:wrap;gap:8px}
+.people b{font-weight:500;font-size:15px;padding:8px 14px;border-radius:99px;background:rgba(244,241,231,.08);border:1px solid var(--line-d)}
+@media(max-width:860px){.legacy-grid{grid-template-columns:minmax(0,1fr)}.tier{grid-template-columns:minmax(0,1fr);gap:8px}}
+</style>
+<section id="legacy">
+  <div class="wrap">
+    <div class="legacy-grid">
+      <div>
+        <span class="eyebrow rv">Where it began</span>
+        <h2 class="rv" style="margin-top:18px">It started with <em class="s">Dadaji.</em></h2>
+        <p class="lead rv">Long before it had a name, Green Mission was simply how our family lived. Ayurveda and naturopathy at home, herbs from our own soil, food grown without pesticides, and a belief that a healthy home begins with healthy earth.</p>
+        <p class="lead rv">Inspired by the spirit of the Save Soil movement and Atmanirbhar Bharat, the family has turned that way of life into a mission any Indian home can join.</p>
+        <div class="roots rv">
+          <div><b>Ayurveda &amp; naturopathy</b><span>Natural remedies and jadi-booti, passed down at home.</span></div>
+          <div><b>Pesticide-free growing</b><span>Clean soil, clean food, grown with care.</span></div>
+          <div><b>Service to community</b><span>Sharing what we grow and what we know.</span></div>
+        </div>
+      </div>
+      <figure class="rv"><img src="../img/family-900.webp" srcset="../img/family-900.webp 900w, ../img/family.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="A family growing tomatoes and chillies together on their terrace" loading="lazy"></figure>
+    </div>
+
+    <div class="tree rv">
+      <h3>The family behind the mission</h3>
+      <div class="tiers">
+        <div class="tier"><span>Roots</span><div class="people"><b>Pandit Govind Ram Ji Marwal</b><b>Smt. Manak Devi Ji Marwal</b></div></div>
+        <div class="tier"><span>Spirit</span><div class="people"><b>Saroj Marwal Ji</b></div></div>
+        <div class="tier"><span>Service</span><div class="people"><b>Gopal G. Marwal Ji</b><b>Swati Marwal Ji</b></div></div>
+        <div class="tier"><span>Leading today</span><div class="people"><b>Arjun Gopal Marwal · Green Mission Head</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
+.c{position:relative;padding:26px;border-radius:26px;background:rgba(244,241,231,.05);border:1px solid var(--line-d);display:flex;flex-direction:column;gap:10px;text-decoration:none;transition:background .3s,transform .3s}
+a.c:hover{background:rgba(244,241,231,.1);transform:translateY(-3px)}
+.c .k{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--sprout);color:var(--deep);margin-bottom:8px}
+.c h3{font-size:22px}
+.c p{font-size:15px;color:rgba(244,241,231,.72)}
+.c .go{margin-top:auto;padding-top:10px;font-size:14px;font-weight:600;color:var(--sprout)}
+@media(max-width:960px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="dark" id="pillars">
+  <div class="wrap">
+    <span class="eyebrow rv">One mission, 360°</span>
+    <h2 class="rv" style="margin-top:18px">Six ways the mission <em class="s">reaches every home.</em></h2>
+    <p class="lead rv">Each one starts small and stays practical, from three pots on a balcony to a programme in every school.</p>
+    <div class="cards">
+      <a class="c rv" href="../"><span class="k"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V11"/><path d="M12 11C12 7 9 4 4 4c0 4 3 7 8 7Z"/><path d="M12 13c0-3 2.5-6 8-6 0 3.5-3 6-8 6Z"/></svg></span><h3>Grow</h3><p>NMT Green Ride 2026: every home grows neembu, mirchi and tamatar, starting in Indore.</p><span class="go">See the campaign →</span></a>
+      <a class="c rv" href="#box"><span class="k"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M12 11v5M9.5 13.5h5"/></svg></span><h3>Heal</h3><p>The Medicinal Box: Ayurvedic, natural remedies for the home, from the family's own tradition.</p><span class="go">About the box →</span></a>
+      <a class="c rv" href="#schools"><span class="k"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5Z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><h3>Learn</h3><p>A school programme for modern, natural agriculture, so children grow up knowing where food comes from.</p><span class="go">For schools →</span></a>
+      <a class="c rv" href="#food"><span class="k"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M12 6c0-2 1-3 3-3M9 13l2 2 4-4"/></svg></span><h3>Pure food</h3><p>Chemical-free, export-quality produce, because Indian food should be trusted everywhere.</p><span class="go">Why it matters →</span></a>
+      <a class="c rv" href="#book"><span class="k"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2Z"/><path d="M4 19V5M9 7h6"/></svg></span><h3>Inspire</h3><p>An inspiration book sharing the family's journey and the ideas behind the mission.</p><span class="go">The book →</span></a>
+      <a class="c rv" href="#arts"><span class="k"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></span><h3>Celebrate</h3><p>Concerts and cultural events with Call It Arts Production, bringing people together for a greener India.</p><span class="go">Arts &amp; events →</span></a>
+    </div>
+  </div>
+</section>
+
+<style>
+.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.feature.rev>figure{order:2}
+.feature figure{border-radius:28px;overflow:hidden;aspect-ratio:5/4;background:var(--mist)}
+.feature figure img{width:100%;height:100%;object-fit:cover}
+.ticks{list-style:none;margin-top:24px;display:grid;gap:12px}
+.ticks li{display:flex;gap:12px;font-size:16px}
+.ticks li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--sprout) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23071E17' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/12px no-repeat}
+.feature .btn{margin-top:28px}
+.box-art{position:relative;display:grid;place-items:center;background:linear-gradient(160deg,var(--pine),var(--deep))!important}
+.box-art .lid{width:62%;aspect-ratio:1.35;border-radius:18px;background:var(--paper);box-shadow:0 30px 60px rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:18px;text-align:center}
+.box-art .lid img{width:54px}
+.box-art .lid b{font-size:clamp(16px,2vw,22px);color:var(--pine);line-height:1.1}
+.box-art .lid span{font-size:12px;color:var(--muted)}
+.box-art .herb{position:absolute;width:26%;opacity:.9}
+@media(max-width:860px){.feature{grid-template-columns:minmax(0,1fr)}.feature.rev>figure{order:0}}
+</style>
+<section id="box">
+  <div class="wrap feature">
+    <figure class="box-art rv" aria-label="Illustration of the Green Mission Medicinal Box">
+      <img class="herb" src="../img/leaf-900.webp" alt="" style="left:-4%;top:6%;transform:rotate(-18deg);border-radius:50%">
+      <div class="lid"><img src="../brand/logos/gmi-mark-pine.svg" alt=""><b>The Medicinal Box</b><span>Ayurveda · Naturopathy · Jadi-booti</span></div>
+    </figure>
+    <div>
+      <span class="eyebrow rv">Heal</span>
+      <h2 class="rv" style="margin-top:18px">The Medicinal Box: <em class="s">nature's first aid.</em></h2>
+      <p class="lead rv">A home kit of trusted Ayurvedic and natural remedies, drawn from the family's own tradition of healing with herbs instead of reaching for chemicals first.</p>
+      <ul class="ticks rv">
+        <li>Rooted in Ayurveda and naturopathy</li>
+        <li>Herbs grown and chosen with care</li>
+        <li>A natural alternative to keep at home</li>
+      </ul>
+      <a class="btn btn-pine rv" href="https://wa.me/919920713135?text=Hi%2C%20I%27d%20like%20to%20know%20more%20about%20the%20Green%20Mission%20Medicinal%20Box" target="_blank" rel="noopener">Ask about the box on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="schools" style="padding-top:0">
+  <div class="wrap feature rev">
+    <figure class="rv"><img src="../img/rooftop-900.webp" srcset="../img/rooftop-900.webp 900w, ../img/rooftop.webp 1800w" sizes="(max-width:860px) 100vw, 50vw" alt="Neighbours learning to grow plants on a rooftop" loading="lazy"></figure>
+    <div>
+      <span class="eyebrow rv">Learn</span>
+      <h2 class="rv" style="margin-top:18px">Green Mission <em class="s">in every school.</em></h2>
+      <p class="lead rv">We partner with schools to teach modern, natural agriculture by doing: children grow, observe and take the habit home to their families.</p>
+      <ul class="ticks rv">
+        <li>Hands-on growing sessions on campus</li>
+        <li>Soil, water and chemical-free farming, made simple</li>
+        <li>Every student takes the mission home</li>
+      </ul>
+      <a class="btn btn-pine rv" href="https://wa.me/919920713135?text=Hi%2C%20I%27d%20like%20to%20bring%20Green%20Mission%20to%20our%20school" target="_blank" rel="noopener">Bring it to your school</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.food{position:relative;color:var(--paper);overflow:hidden}
+.food .bg{position:absolute;inset:0;background:url(../img/fields.webp) center/cover}
+.food::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,30,23,.94) 0%,rgba(7,30,23,.78) 55%,rgba(7,30,23,.45) 100%)}
+.food .wrap{position:relative;z-index:1}
+.food .lead{color:rgba(244,241,231,.8)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px;max-width:980px}
+.steps div{padding:22px;border-radius:22px;background:rgba(244,241,231,.08);border:1px solid var(--line-d);backdrop-filter:blur(6px)}
+.steps b{display:block;font-size:18px;margin-bottom:6px}
+.steps span{font-size:15px;color:rgba(244,241,231,.75)}
+.steps i{font-style:normal;display:block;font-size:13px;font-weight:600;color:var(--sprout);margin-bottom:10px}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="food" id="food">
+  <div class="bg" role="img" aria-label="Rolling green fields"></div>
+  <div class="wrap">
+    <span class="eyebrow rv">Pure food</span>
+    <h2 class="rv" style="margin-top:18px;max-width:16ch">Food the world <em class="s">can trust.</em></h2>
+    <p class="lead rv">Indian produce is sometimes turned away abroad because of chemical residue. The answer starts at the root: cleaner soil, natural inputs and farmers and families who know how to grow without heavy chemicals.</p>
+    <div class="steps">
+      <div class="rv"><i>The problem</i><b>Too many chemicals</b><span>Residue keeps good Indian food out of export markets and off healthy plates.</span></div>
+      <div class="rv"><i>Our approach</i><b>Natural, from the soil up</b><span>Pesticide-free growing and the family's natural methods, shared openly.</span></div>
+      <div class="rv"><i>The goal</i><b>Export-quality, at home</b><span>Food clean enough for any market, starting with your own kitchen.</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.panel{border-radius:30px;padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;gap:14px;min-height:360px}
+.panel h2{font-size:clamp(28px,3.6vw,40px)}
+.panel p{font-size:16px}
+.p-book{background:var(--mist)}
+.p-book p{color:var(--muted)}
+.p-arts{background:#0a0a0a;color:#f6f4f1}
+.p-arts p{color:#d9d5d0}
+.p-arts .eyebrow{color:#ff3a40;border-color:rgba(255,255,255,.14)}
+.p-arts .btn{background:#ec1c24;color:#fff;align-self:flex-start;margin-top:auto}
+.bookmock{margin-top:auto;display:flex;align-items:flex-end;gap:18px}
+.cover{width:120px;aspect-ratio:.7;border-radius:6px 12px 12px 6px;background:linear-gradient(160deg,var(--canopy),var(--pine));box-shadow:inset 6px 0 0 rgba(0,0,0,.18),0 18px 30px rgba(15,58,46,.3);display:flex;flex-direction:column;justify-content:space-between;padding:14px 12px;color:var(--paper)}
+.cover img{width:30px}
+.cover b{font-size:13px;line-height:1.15}
+.bookmock small{font-size:13px;color:var(--muted)}
+@media(max-width:860px){.duo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section>
+  <div class="wrap duo">
+    <div class="panel p-book rv" id="book">
+      <span class="eyebrow" style="align-self:flex-start">Inspire</span>
+      <h2>The inspiration <em class="s">book.</em></h2>
+      <p>The story of a family, a guru's teaching and a green way of life, written so others can begin their own. Coming soon from Green Mission India 360°.</p>
+      <div class="bookmock"><div class="cover" aria-hidden="true"><img src="../brand/logos/gmi-mark-paper.svg" alt=""><b>Green Mission<br>The Inspiration</b></div><small>Launch details<br>to be announced</small></div>
+    </div>
+    <div class="panel p-arts rv" id="arts">
+      <span class="eyebrow" style="align-self:flex-start">Celebrate</span>
+      <h2>Arts, concerts <em class="s">&amp; culture.</em></h2>
+      <p>With Call It Arts Production, Green Mission brings people together through concerts and cultural events that carry the message of a greener, self-reliant India.</p>
+      <img src="../brand/logos/ciap-production-credit-paper.svg" alt="Produced by Call It Arts Production" style="width:220px;opacity:.9">
+      <a class="btn" href="https://wa.me/919920713135?text=Hi%2C%20I%27d%20like%20to%20know%20about%20Green%20Mission%20events" target="_blank" rel="noopener">Ask about events</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{background:var(--pine);color:var(--paper);border-radius:36px;padding:clamp(36px,6vw,72px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;align-items:end}
+.cta .lead{color:rgba(244,241,231,.78)}
+.cta .acts{display:flex;flex-direction:column;gap:10px}
+.cta .acts .btn{justify-content:space-between}
+.cta .btn-ghost{color:var(--paper)}
+footer{padding:40px 0 60px;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+footer img{height:34px;width:auto}
+@media(max-width:860px){.cta{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta rv">
+      <div>
+        <span class="eyebrow">Join the mission</span>
+        <h2 style="margin-top:18px">First the home. Then the city. <em class="s">Then the country.</em></h2>
+        <p class="lead">Grow with us, bring the programme to your school, or ask about the Medicinal Box. Visit us at Green House, 2/5 Mahesh Nagar, Indore.</p>
+      </div>
+      <div class="acts">
+        <a class="btn btn-lime" href="https://wa.me/919920713135" target="_blank" rel="noopener">WhatsApp · +91 99207 13135 <span>→</span></a>
+        <a class="btn btn-ghost" href="https://instagram.com/greenmission.in" target="_blank" rel="noopener">Instagram · @greenmission.in <span>→</span></a>
+        <a class="btn btn-ghost" href="../">NMT Green Ride 2026 <span>→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="../brand/logos/gmi-horizontal-pine.svg" alt="Green Mission India 360°">
+    <span>© 2026 Green Mission India 360° · Green House, Indore · Green Mission Head: Arjun Gopal Marwal</span>
+  </div>
+</footer>
+
+<script>
+{
+  const els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(el=>io.observe(el));
+  }else els.forEach(el=>el.classList.add('in'));
+}
+</script>
+</body>
+</html>
