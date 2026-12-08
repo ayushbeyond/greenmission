@@ -780,6 +780,46 @@ footer{background:var(--deep);color:var(--paper);padding:clamp(90px,10vw,130px) 
   </div>
 </section>
 
+<!-- GREEN MISSION 360 (teaser of /mission/) -->
+<style>
+.gm360 .gm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.gm-card{display:flex;flex-direction:column;border-radius:26px;overflow:hidden;background:rgba(244,241,231,.05);border:1px solid rgba(244,241,231,.14);text-decoration:none;color:inherit;transition:transform .3s,background .3s}
+.gm-card:hover{transform:translateY(-4px);background:rgba(244,241,231,.09)}
+.gm-card figure{aspect-ratio:16/10;overflow:hidden;margin:0}
+.gm-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gm-card:hover img{transform:scale(1.05)}
+.gm-body{padding:22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.gm-tag{font-size:12px;font-weight:600;color:var(--sprout,#D4E85A)}
+.gm-body b{font-size:20px;line-height:1.2;font-weight:600}
+.gm-body p{font-size:15px;color:rgba(244,241,231,.72);margin:0}
+.gm-more{margin-top:auto;padding-top:10px;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--sprout,#D4E85A)}
+.gm-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.gm-chips a{font-size:14px;font-weight:500;padding:9px 15px;border-radius:99px;border:1px solid rgba(244,241,231,.18);text-decoration:none;color:inherit}
+.gm-chips a:hover{background:rgba(244,241,231,.08)}
+.gm-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:36px;padding-top:28px;border-top:1px solid rgba(244,241,231,.14)}
+.gm-cta p{margin:0;color:rgba(244,241,231,.72);font-size:15px;max-width:520px}
+@media(max-width:960px){.gm360 .gm-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:620px){.gm360 .gm-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="dark gm360" id="green-mission">
+  <div class="wrap">
+    <div class="split-head" style="margin-bottom:0">
+      <div><span class="eyebrow rv">Green Mission India 360°</span><h2 class="rv" style="margin-top:18px">The ride is one part.<br><span class="soft">The mission is 360°.</span></h2></div>
+      <p class="lead rv">NMT Green Ride is the first campaign of Green Mission India 360°, the Marwal family's mission to grow, heal and teach the way Dadaji lived.</p>
+    </div>
+    <div class="gm-grid">
+      <a class="gm-card rv" href="mission/#box"><figure><img src="img/leaf-900.webp" alt="Water droplets on a green leaf" loading="lazy" decoding="async"></figure><div class="gm-body"><span class="gm-tag">Heal</span><b>The Medicinal Box</b><p>Ayurvedic, natural remedies for the home, from the family's own tradition.</p><span class="gm-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+      <a class="gm-card rv" href="mission/#schools"><figure><img src="img/rooftop-900.webp" alt="Neighbours learning to grow on a rooftop" loading="lazy" decoding="async"></figure><div class="gm-body"><span class="gm-tag">Learn</span><b>Green Mission in every school</b><p>Hands-on natural farming for students, who take the habit home.</p><span class="gm-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+      <a class="gm-card rv" href="mission/#food"><figure><img src="img/fields-900.webp" alt="Rolling green fields" loading="lazy" decoding="async"></figure><div class="gm-body"><span class="gm-tag">Pure food</span><b>Food the world can trust</b><p>Chemical-free, export-quality produce, starting from cleaner soil.</p><span class="gm-more">Read more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div></a>
+    </div>
+    <div class="gm-chips rv"><a href="mission/#legacy">Dadaji's legacy</a><a href="mission/#book">The inspiration book</a><a href="mission/#arts">Arts &amp; concerts</a></div>
+    <div class="gm-cta rv">
+      <p>The family's story, the Medicinal Box, the schools programme and everything else Green Mission does.</p>
+      <a class="btn btn-lime" href="mission/">Read the full Green Mission story<span class="ar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
 <!-- GREEN HOMES -->
 <section style="padding-top:0">
   <div class="wrap">
