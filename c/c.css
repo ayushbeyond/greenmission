@@ -182,3 +182,8 @@ footer img{height:30px;width:auto}
 @media print{.nav,.wa{display:none!important}.rv{opacity:1!important;transform:none!important}section{break-inside:avoid}}
 .stamps span{overflow:hidden;word-break:break-word;hyphens:auto}
 @media(max-width:560px){.passport{padding:18px}.stamps{gap:6px}.stamps span{font-size:8.5px;padding:2px}}
+
+/* wide photo band */
+figure.wide{margin-top:36px;border-radius:28px;overflow:hidden;aspect-ratio:21/9}
+figure.wide img{width:100%;height:100%;object-fit:cover}
+@media(max-width:700px){figure.wide{aspect-ratio:4/3}}
